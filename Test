@@ -1,0 +1,6 @@
+local Window = Library.new({ Title = "Minha UI", Theme = "Dark" })
+Window:CreateSettingsTab()
+
+local Tab = Window:CreateTab("Principal")
+local Section = Tab:CreateSection("Exemplo")
+Section:AddButton("Clique aqui", function() print("Oi!") end)
